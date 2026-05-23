@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.pem
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated data (regenerate with scripts/generate_synthetic_data.py)
+data/raw/*.csv
+!data/raw/.gitkeep
